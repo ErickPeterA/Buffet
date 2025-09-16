@@ -1,0 +1,152 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+img {
+  width: 90%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Títulos */
+h1 {
+  color: #2c3e50;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  color: #34495e;
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0));
+  margin: 2rem 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  text-align: left;
+}
+
+p {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-weight: bold;
+}
+
+.campos {
+  padding: 0.8rem 1rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.campos:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+}
+
+p input[type="checkbox"],
+p input[type="radio"] {
+  margin-right: 0.7rem;
+}
+
+p label[for="cartao"],
+p label[for="pagto"]+input {
+  display: inline-flex;
+  align-items: center;
+  font-weight: normal;
+  margin-bottom: 0;
+}
+
+p:has(input[type="radio"]) {
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn.submit {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn.submit:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+}
+
+.btn.reset {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn.reset:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+}
+
+p:has(.btn) {
+  flex-direction: row;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+h2[class^="resposta"] {
+  background-color: #e9f5ff;
+  color: #0056b3;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  min-height: 2rem;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
